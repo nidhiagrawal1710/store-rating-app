@@ -1,0 +1,38 @@
+.owner-dashboard {
+  padding: 20px;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.owner-dashboard h2 {
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.owner-message {
+  margin-bottom: 15px;
+  color: green;
+}
+
+.owner-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.owner-table th, .owner-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.owner-table th {
+  background: #f0f0f0;
+}
+
+.owner-table tr:hover {
+  background: #f9f9f9;
+}

@@ -1,0 +1,59 @@
+.dashboard-container {
+  padding: 20px;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.dashboard-container h2 {
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.message {
+  margin-bottom: 15px;
+  color: green;
+}
+
+.stores-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.stores-table th, .stores-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.stores-table th {
+  background: #f0f0f0;
+}
+
+.stores-table tr:hover {
+  background: #f9f9f9;
+}
+
+.rate-button {
+  margin: 0 3px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.rate-button.active {
+  background: gold;
+  color: white;
+}
+
+.rate-button:not(.active) {
+  background: #e0e0e0;
+}
+
+.rate-button:not(.active):hover {
+  background: #d0d0d0;
+}
